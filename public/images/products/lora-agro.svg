@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#090f24"/>
+      <stop offset="100%" stop-color="#110b29"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coreGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#grid)"/>
+  <circle cx="300" cy="185" r="160" fill="url(#glow1)"/>
+  <path d="M40 60 L120 60 L145 85 M560 60 L480 60 L455 85 M40 340 L120 340 L145 315 M560 340 L480 340 L455 315" fill="none" stroke="#06b6d4" stroke-width="1.5" opacity="0.45"/>
+  
+        <polygon points="300,115 360,150 360,220 300,255 240,220 240,150" fill="#0b1224" stroke="#06b6d4" stroke-width="2.5"/>
+        <polygon points="300,136 342,160 342,210 300,234 258,210 258,160" fill="url(#coreGrad)" opacity="0.85"/>
+        <circle cx="300" cy="185" r="14" fill="#e0f2fe"/>
+      
+  <text x="300" y="315" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="3">LORAWAN</text>
+  <text x="300" y="342" text-anchor="middle" fill="#06b6d4" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2.5">SOLAR IOT ARRAY</text>
+</svg>

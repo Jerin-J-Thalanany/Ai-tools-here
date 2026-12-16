@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#090f24"/>
+      <stop offset="100%" stop-color="#110b29"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coreGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#grid)"/>
+  <circle cx="300" cy="185" r="160" fill="url(#glow1)"/>
+  <path d="M40 60 L120 60 L145 85 M560 60 L480 60 L455 85 M40 340 L120 340 L145 315 M560 340 L480 340 L455 315" fill="none" stroke="#3b82f6" stroke-width="1.5" opacity="0.45"/>
+  
+        <rect x="242" y="127" width="116" height="116" rx="14" fill="#0b1224" stroke="#3b82f6" stroke-width="2.5"/>
+        <rect x="262" y="147" width="76" height="76" rx="8" fill="url(#coreGrad)" opacity="0.85"/>
+        <path d="M222 150 h20 M222 173 h20 M222 197 h20 M222 220 h20 M358 150 h20 M358 173 h20 M358 197 h20 M358 220 h20" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+        <path d="M265 107 v20 M288 107 v20 M312 107 v20 M335 107 v20 M265 243 v20 M288 243 v20 M312 243 v20 M335 243 v20" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+      
+  <text x="300" y="315" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="3">ESP32-S3</text>
+  <text x="300" y="342" text-anchor="middle" fill="#3b82f6" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2.5">NEURAL EDGE KIT</text>
+</svg>
